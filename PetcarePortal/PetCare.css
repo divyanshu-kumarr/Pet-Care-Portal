@@ -1,0 +1,227 @@
+
+/* Basic Layout */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    background-color: white;
+}
+
+.main {
+    flex: 1;
+}
+
+/* Common Heading Colours */
+
+.sidebar h2, .sidebar h4, header h1,
+.welcome h1, .stat-box h2, .overview h3,
+.pets-heading h2, .pet-card h2, .history-page h2,
+.history-box h3, .history-table th, .providers-page h2,
+.provider-card h3, .owner-page h2, .owner-page h3 {
+    color: #235447;
+}
+
+.overview p, .pet-card p, .provider-card p, .owner-info p {
+    color: #555555;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 200px;
+    min-height: 100vh;
+    background-color: #f1f4f1;
+    border-right: 1px solid lightgray;
+}
+
+.sidebar h2 {
+    padding: 15px;
+}
+
+.sidebar h4 {
+    padding-left: 15px;
+    margin-top: 30px;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #333333;
+    padding: 15px;
+}
+
+.sidebar a:hover, .active {
+    background-color: #d7e5db;
+}
+
+/* Header */
+
+header {
+    background-color: #e4ede7;
+    padding: 20px;
+    border-bottom: 1px solid lightgray;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* Common Page Styles */
+
+.overview, .pets-page, .history-page,
+.providers-page, .owner-page {
+    padding: 25px;
+    background-color: #f7f8f6;
+}
+
+.welcome, .owner-info {
+    background-color: #e4ede0;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+/* Buttons */
+
+button {
+    background-color: #235447;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #34705e;
+}
+
+.delete-btn {
+    background-color: #b94a48;
+}
+
+.delete-btn:hover {
+    background-color: #963735;
+}
+
+/* Common Flexbox Layouts */
+
+.statistics, .details, .services,
+#petList, .providers-list, .owner-container {
+    display: flex;
+    gap: 20px;
+}
+
+.statistics, .details, .services {
+    gap: 15px;
+}
+
+.statistics, .details, #petList,
+.providers-list, .owner-container, .history-box {
+    margin-top: 20px;
+}
+
+#petList, .providers-list {
+    flex-wrap: wrap;
+}
+
+/* Common Cards */
+
+.stat-box, .detail-box, .service-box,
+.pet-card, .history-box, .provider-card, .owner-form {
+    background-color: white;
+    border: 1px solid lightgray;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.stat-box, .detail-box, .service-box,
+.provider-card, .owner-info {
+    flex: 1;
+}
+
+.stat-box {
+    padding: 15px;
+}
+
+.stat-box h2 {
+    margin: 0;
+}
+
+/* My Pets */
+
+.pets-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pet-card {
+    width: 250px;
+}
+
+.pet-card hr, .provider-card hr {
+    border: none;
+    border-top: 1px solid lightgray;
+    margin: 20px 0;
+}
+
+/* Care History */
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history-table th {
+    background-color: #e4ede0;
+    text-align: left;
+}
+
+.history-table th, .history-table td {
+    padding: 15px;
+    border: 1px solid lightgray;
+}
+
+/* Care Providers */
+
+.provider-card {
+    min-width: 220px;
+}
+
+.provider-card p {
+    font-size: 14px;
+}
+
+/* Owner Profile */
+
+.owner-form {
+    flex: 2;
+    padding: 25px;
+}
+
+.owner-form label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+.owner-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.owner-form button {
+    margin-top: 20px;
+}
+
+.owner-info {
+    border: 1px solid lightgray;
+}
+
+.owner-info li {
+    margin-bottom: 15px;
+}
